@@ -35,7 +35,7 @@ If you want a navigation bar on the right side of your Wiki, copy this:
 * [[Home]]
 * [[The Squad: Roles & Prompts|The-Squad]]
 * [[The Workflow Protocol|Workflow]]
-* [[Project Manifestos|Manifesto]]
+* [[Project Manifesto.md|Manifesto]]
 
 Optional Page: The-Squad.md
 If you want a detailed page for the agents, you can paste this into a new Wiki page:
