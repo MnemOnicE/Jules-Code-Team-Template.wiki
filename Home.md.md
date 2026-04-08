@@ -9,9 +9,9 @@
 ### 1. Initialize the Squad
 Run the onboarding script to configure your team, set governance, and unpack the project structure.
 
-bash
+```bash
 python template_source/scripts/init_project.py
-
+```
 
 ### 2. Answer the "Interview"
 **Brain** will wake up and ask you:
@@ -25,11 +25,12 @@ python template_source/scripts/init_project.py
 
 Once initialized, you can run the agent system directly from the command line:
 
-bash
+```bash
 python3 -m src.main --task "Optimize the database query"
-
+```
 
 Or process a specific file:
 
-bash
+```bash
 python3 -m src.main --file path/to/file.py
+```
